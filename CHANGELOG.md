@@ -1,3 +1,10 @@
+## [5.0.5](https://github.com/Lundalogik/eslint-config/compare/v5.0.4...v5.0.5) (2026-12-03)
+
+### Bug Fixes
+
+
+* **eslint:** turn off unicorn/prefer-options-parameter ([dfd2b0b](https://github.com/Lundalogik/eslint-config/commit/dfd2b0b83da5c0b0e6f2b8fbdb445db63731df70))
+
 ## [5.0.4](https://github.com/Lundalogik/eslint-config/compare/v5.0.3...v5.0.4) (2026-12-03)
 
 ### Bug Fixes
