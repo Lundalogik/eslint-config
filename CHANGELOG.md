@@ -1,3 +1,10 @@
+## [5.0.4](https://github.com/Lundalogik/eslint-config/compare/v5.0.3...v5.0.4) (2026-12-03)
+
+### Bug Fixes
+
+
+* **eslint:** turn off sonarjs/parameterized-tests ([f8b8891](https://github.com/Lundalogik/eslint-config/commit/f8b8891fe201db3bd2c142886014693d6e8dc9bc))
+
 ## [5.0.3](https://github.com/Lundalogik/eslint-config/compare/v5.0.2...v5.0.3) (2026-10-15)
 
 ### Bug Fixes
