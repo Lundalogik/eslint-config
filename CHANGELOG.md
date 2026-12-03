@@ -1,3 +1,10 @@
+## [5.0.6](https://github.com/Lundalogik/eslint-config/compare/v5.0.5...v5.0.6) (2026-12-03)
+
+### Bug Fixes
+
+
+* **eslint:** turn off unicorn rules that hurt readability or change behaviour ([73fe5de](https://github.com/Lundalogik/eslint-config/commit/73fe5def3decaf8d159c7ed80c7b2817ff8477b3))
+
 ## [5.0.5](https://github.com/Lundalogik/eslint-config/compare/v5.0.4...v5.0.5) (2026-12-03)
 
 ### Bug Fixes
