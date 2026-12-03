@@ -116,6 +116,15 @@ export default defineConfig([
             'unicorn/prefer-number-coercion': 'off',
             'unicorn/prefer-simple-condition-first': 'off',
             'unicorn/prefer-options-parameter': 'off',
+            'unicorn/prefer-combined-guards': 'off',
+            'unicorn/prefer-smaller-scope': [
+                'error',
+                { checkTypeAliases: false },
+            ],
+            'unicorn/prefer-default-parameters': [
+                'error',
+                { checkFallbackExpressions: false },
+            ],
             'unicorn/prefer-promise-with-resolvers': 'off',
             'unicorn/prefer-iterator-to-array': 'off',
             'unicorn/prefer-dom-node-html-methods': 'off',
