@@ -92,6 +92,7 @@ export default defineConfig([
             ],
             'jsdoc/tag-lines': 'off',
             'sonarjs/no-unused-vars': 'off',
+            'sonarjs/parameterized-tests': 'off',
             'sonarjs/todo-tag': 'off',
             '@typescript-eslint/no-unused-vars': [
                 'error',
