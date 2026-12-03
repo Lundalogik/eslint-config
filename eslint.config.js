@@ -115,6 +115,7 @@ export default defineConfig([
             'unicorn/consistent-boolean-name': 'off',
             'unicorn/prefer-number-coercion': 'off',
             'unicorn/prefer-simple-condition-first': 'off',
+            'unicorn/prefer-options-parameter': 'off',
             'unicorn/prefer-promise-with-resolvers': 'off',
             'unicorn/prefer-iterator-to-array': 'off',
             'unicorn/prefer-dom-node-html-methods': 'off',
